@@ -21,7 +21,7 @@ You can also try the app without an account first. The sample project uses scrip
 2. If Windows says it does not know the publisher, choose "More info" and then "Run anyway". The file has no paid certificate.
 3. Choose a language, say your name and connect your account.
 
-New versions come by themselves. The app looks for one after it starts and every six hours, checks its signature, and installs it when you close the app.
+New versions come by themselves. The app looks for one after it starts and every six hours, checks its signature, and installs it when you close the app. You can also press "Check for updates" at the bottom left of the window. You need this page only once.
 
 Everybody uses their own accounts. Don't share a sign-in or an API key with anybody, and never send a key to somebody by message.
 
@@ -50,7 +50,7 @@ Sahak AI ជាក្រុមហ៊ុនបុគ្គលិក AI ដែល�
 2. បើ Windows ថាមិនស្គាល់អ្នកផលិត ចុច «More info» រួច «Run anyway»។ ឯកសារនេះមិនមាន Certificate បង់លុយទេ។
 3. រើសភាសា ដាក់ឈ្មោះ ហើយភ្ជាប់គណនីរបស់បង។
 
-កំណែថ្មីមកដោយខ្លួនឯង។ កម្មវិធីរកមើលក្រោយពេលបើក និងរៀងរាល់ 6 ម៉ោង ពិនិត្យហត្ថលេខា ហើយដំឡើងពេលបងបិទកម្មវិធី។
+កំណែថ្មីមកដោយខ្លួនឯង។ កម្មវិធីរកមើលក្រោយពេលបើក និងរៀងរាល់ 6 ម៉ោង ពិនិត្យហត្ថលេខា ហើយដំឡើងពេលបងបិទកម្មវិធី។ បងក៏អាចចុច «ពិនិត្យរកកំណែថ្មី» នៅខាងក្រោមឆ្វេងដែរ។ បងត្រូវការទំព័រនេះតែម្ដងទេ។
 
 ម្នាក់ៗប្រើគណនីរបស់ខ្លួន។ កុំចែក Login ឬ API Key ឱ្យអ្នកណា ហើយកុំផ្ញើ Key តាមសារ។
 
