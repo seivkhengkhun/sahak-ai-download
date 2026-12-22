@@ -4,6 +4,8 @@
 
 Sahak AI runs a company of AI agents on your own Windows computer. You write a goal in Khmer or English. 31 agents in 9 departments plan it, do the work, check each other and report to you. They think with your own AI accounts: Claude, Codex from OpenAI, or Gemini from Google.
 
+When they build a website, you open it in the app and point at what should change. You can call them and talk in Khmer or English, and you can reach them from your phone through a Telegram bot of your own.
+
 ## What you need
 
 - A 64-bit computer with Windows 11. Windows 10 should work, but nobody has tried it.
@@ -14,6 +16,8 @@ Sahak AI runs a company of AI agents on your own Windows computer. You write a g
   - Gemini: an API key from [Google AI Studio](https://aistudio.google.com/apikey).
 
 You can also try the app without an account first. The sample project uses scripted agents.
+
+For voice calls you need a microphone. The app downloads the voices when you switch them on (1.4 to 4.6 GB). Hearing and speaking happen on your computer and cost nothing.
 
 ## Install
 
@@ -33,6 +37,8 @@ Everybody uses their own accounts. Don't share a sign-in or an API key with anyb
 
 Sahak AI ជាក្រុមហ៊ុនបុគ្គលិក AI ដែលធ្វើការលើកុំព្យូទ័រ Windows របស់បង។ បងសរសេរគោលដៅជាខ្មែរ ឬអង់គ្លេស។ បុគ្គលិក 31 នាក់ ក្នុង 9 ផ្នែក រៀបផែនការ ធ្វើការ ពិនិត្យការងារគ្នា ហើយរាយការណ៍មកបង។ គេគិតដោយប្រើគណនី AI របស់បងផ្ទាល់៖ Claude, Codex របស់ OpenAI ឬ Gemini របស់ Google។
 
+ពេលគេធ្វើវេបសាយ បងបើកវាក្នុងកម្មវិធី ហើយចុចលើកន្លែងដែលចង់ឱ្យកែ។ បង Call ទៅនិយាយជាមួយគេបាន ជាខ្មែរ ឬអង់គ្លេស ហើយទាក់ទងគេពីទូរស័ព្ទបាន តាម Telegram Bot ផ្ទាល់ខ្លួនរបស់បង។
+
 ### ត្រូវការអ្វីខ្លះ
 
 - កុំព្យូទ័រ Windows 11 64-bit។ Windows 10 គួរតែដំណើរការ តែមិនទាន់មានអ្នកសាកទេ។
@@ -43,6 +49,8 @@ Sahak AI ជាក្រុមហ៊ុនបុគ្គលិក AI ដែល�
   - Gemini៖ API Key ពី [Google AI Studio](https://aistudio.google.com/apikey)។
 
 មិនទាន់មានគណនីក៏សាកមើលបាន។ គម្រោងគំរូប្រើបុគ្គលិកតាមស្គ្រីប។
+
+បើចង់ Call ត្រូវមាន Microphone មួយ។ កម្មវិធី Download សំឡេងពេលបងបើកប្រើវា (1.4 ទៅ 4.6 GB)។ ការស្ដាប់ និងការនិយាយ ធ្វើនៅលើកុំព្យូទ័ររបស់បង ហើយមិនអស់លុយទេ។
 
 ### របៀបដំឡើង
 
