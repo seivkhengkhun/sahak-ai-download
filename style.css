@@ -128,7 +128,7 @@ code { font: 13px/1.5 'Cascadia Mono', Consolas, monospace; overflow-wrap: anywh
 .ways { display: flex; flex-wrap: wrap; gap: 20px; list-style: none; }
 .ways .button { background: var(--gold); color: var(--ink); min-height: 56px; font-size: 18px; }
 .ways .button:hover { background: #f5cd72; }
-.ways p { margin-top: 8px; font-size: 15px; }
+.ways p { margin-top: 14px; font-size: 15px; }
 .qr { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; padding: 18px; border-radius: 16px; background: #fff; color: var(--ink); flex-basis: 100%; }
 .qr img { width: 240px; height: auto; border-radius: 8px; }
 .qr div { flex: 1 1 180px; }
