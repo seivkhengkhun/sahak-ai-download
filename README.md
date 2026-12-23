@@ -1,6 +1,8 @@
 # Sahak AI (សហការ AI)
 
-**[Download the newest version](https://github.com/seivkhengkhun/sahak-ai-download/releases/latest)** (the file `Sahak-AI-Setup-….exe`)
+**[Go to the website and download Sahak AI](https://seivkhengkhun.github.io/sahak-ai-download/)**
+
+Sahak AI is in beta and free for the first month.
 
 Sahak AI runs a company of AI agents on your own Windows computer. You write a goal in Khmer or English. 31 agents in 9 departments plan it, do the work, check each other and report to you. They think with your own AI accounts: Claude, Codex from OpenAI, or Gemini from Google.
 
@@ -33,7 +35,9 @@ Everybody uses their own accounts. Don't share a sign-in or an API key with anyb
 
 ## ភាសាខ្មែរ
 
-**[Download កំណែថ្មីបំផុត](https://github.com/seivkhengkhun/sahak-ai-download/releases/latest)** (ឯកសារ `Sahak-AI-Setup-….exe`)
+**[ចូលវេបសាយ ហើយ Download Sahak AI](https://seivkhengkhun.github.io/sahak-ai-download/km/)**
+
+Sahak AI នៅជាកំណែ Beta ហើយប្រើឥតគិតថ្លៃ 1 ខែដំបូង។
 
 Sahak AI ជាក្រុមហ៊ុនបុគ្គលិក AI ដែលធ្វើការលើកុំព្យូទ័រ Windows របស់បង។ បងសរសេរគោលដៅជាខ្មែរ ឬអង់គ្លេស។ បុគ្គលិក 31 នាក់ ក្នុង 9 ផ្នែក រៀបផែនការ ធ្វើការ ពិនិត្យការងារគ្នា ហើយរាយការណ៍មកបង។ គេគិតដោយប្រើគណនី AI របស់បងផ្ទាល់៖ Claude, Codex របស់ OpenAI ឬ Gemini របស់ Google។
 
